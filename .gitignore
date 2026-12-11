@@ -1,0 +1,5 @@
+﻿__pycache__/
+*.py[cod]
+show_hide_state.json
+config.json
+presets.json
