@@ -9,6 +9,7 @@ import socket
 import threading
 import subprocess
 from ctypes import wintypes
+from collections import deque
 from pathlib import Path
 
 import psutil
@@ -233,7 +234,7 @@ FPS_PRESETS = ["Uncapped", "144 FPS", "240 FPS", "360 FPS", "480 FPS", "999 FPS"
 
 DEFAULT_PRESETS = {
     "Default": {
-        "cps": 18,
+        "cps": 34,
         "cdc": 50,
         "ping_comp": 45,
         "smoothness": 20,
@@ -244,13 +245,13 @@ DEFAULT_PRESETS = {
         "hotkey": "r",
     },
     "Bedwars / Jitter": {
-        "cps": 24,
+        "cps": 34,
         "cdc": 45,
         "ping_comp": 60,
         "smoothness": 35,
         "anti_ghost": True,
         "hit_fix": True,
-        "random_variance": 6,
+        "random_variance": 2,
         "mode": "Hold",
         "hotkey": "v",
     },
