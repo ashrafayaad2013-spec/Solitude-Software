@@ -1,5 +1,11 @@
 ﻿__pycache__/
 *.py[cod]
-show_hide_state.json
+*.bak
+*.zip
+build/
+dist/
+*.spec
 config.json
 presets.json
+show_hide_state.json
+EloExternal_Release/
